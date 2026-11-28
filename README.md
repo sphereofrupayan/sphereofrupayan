@@ -68,24 +68,23 @@ I'm **Rupayan**, a Computer Science & Engineering student at **VIT Vellore** foc
 
 <div align="center">
 
-**Languages**  
+**Languages**
 <img src="https://skillicons.dev/icons?i=cpp,c,py,java,js,ts,html,css&theme=dark" alt="Languages" />
 
-**Frameworks & Libraries**  
+**Frameworks & Libraries**
 <img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,flask,bootstrap,opencv&theme=dark" alt="Frameworks" />
 
-**Cloud, Databases & Tools**  
+**Cloud, Databases & Tools**
 <img src="https://skillicons.dev/icons?i=mysql,sqlite,aws,gcp,cloudflare,vercel,netlify,git,githubactions,postman,figma,arduino&theme=dark" alt="Cloud and Tools" />
 
 </div>
 
 ---
 
-### GitHub Analytics
+### Top Languages
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sphereofrupayan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=818cf8&icon_color=38bdf8&text_color=cbd5e1" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sphereofrupayan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=818cf8&text_color=cbd5e1" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sphereofrupayan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=818cf8&text_color=cbd5e1" alt="Top Languages" />
 </div>
 
 <div align="center">
